@@ -1,0 +1,52 @@
+---
+version: 1
+disable_existing_loggers: False
+formatters:
+  simple:
+    format: '%(asctime)s %(name)s[%(process)d] %(filename)s %(funcName)s line: %(lineno)d ->
+    %(levelname)s %(message)s'
+  color:
+    format: '%(asctime)s %(name)s[%(process)d] %(filename)s %(funcName)s line: %(lineno)d ->
+    %(levelname)s %(message)s'
+    (): __main__.ColoredFormatter
+    use_color: true
+
+handlers:
+  console:
+    class: logging.StreamHandler
+    level: DEBUG
+    formatter: color
+    stream: ext://sys.stdout
+
+  info_file_handler:
+    class: logging.handlers.RotatingFileHandler
+    level: INFO
+    formatter: simple
+    filename: tinfo.log
+    maxBytes: 20971520 # 200MB
+    backupCount: 20
+    encoding: utf8
+
+  debug_file_handler:
+    class: logging.handlers.RotatingFileHandler
+    level: DEBUG
+    formatter: simple
+    filename: tapp.log
+    maxBytes: 20971520 # 200MB
+    backupCount: 20
+    encoding: utf8
+
+  error_file_handler:
+    class: logging.handlers.RotatingFileHandler
+    level: ERROR
+    formatter: simple
+    filename: terrors.log
+    maxBytes: 10485760 # 100MB
+    backupCount: 20
+    encoding: utf8
+
+
+
+root:
+  level: DEBUG
+  handlers: [console, info_file_handler, error_file_handler, debug_file_handler]

@@ -1,0 +1,72 @@
+2023-08-15 13:38:31,366 root[25180] pre_gui.py start_seq line: 149 -> ERROR HELLO
+2023-08-15 13:42:36,414 __main__[21216] pre_gui.py start_seq line: 148 -> ERROR HELLO
+2023-08-15 13:42:49,579 __main__[5556] pre_gui.py start_seq line: 148 -> ERROR HELLO
+2023-08-15 13:45:49,348 __main__[33668] pre_gui.py start_seq line: 151 -> ERROR HELLO
+2023-08-15 13:46:36,307 __main__[33224] pre_gui.py start_seq line: 151 -> ERROR HELLO
+2023-08-15 13:46:36,313 __main__[33224] pre_gui.py start_seq line: 152 -> INFO HELLO there
+2023-08-15 13:47:58,199 __main__[33420] pre_gui.py start_seq line: 151 -> ERROR HELLO
+2023-08-15 13:47:58,206 __main__[33420] pre_gui.py start_seq line: 152 -> INFO HELLO there
+2023-08-15 13:49:26,688 __main__[5188] pre_gui.py start_seq line: 151 -> ERROR HELLO
+2023-08-15 13:49:26,693 __main__[5188] pre_gui.py start_seq line: 152 -> INFO HELLO there
+2023-08-15 13:50:09,057 __main__[31112] pre_gui.py start_seq line: 151 -> ERROR HELLO
+2023-08-15 13:50:09,063 __main__[31112] pre_gui.py start_seq line: 152 -> INFO HELLO there
+2023-08-15 13:50:50,324 __main__[26104] pre_gui.py start_seq line: 151 -> ERROR HELLO
+2023-08-15 13:50:50,327 __main__[26104] pre_gui.py start_seq line: 152 -> INFO HELLO there
+2023-08-15 13:51:38,676 __main__[26104] pre_gui.py start_seq line: 151 -> ERROR HELLO
+2023-08-15 13:51:38,679 __main__[26104] pre_gui.py start_seq line: 152 -> INFO HELLO there
+2023-08-15 13:51:43,271 __main__[26104] pre_gui.py start_seq line: 151 -> ERROR HELLO
+2023-08-15 13:51:43,273 __main__[26104] pre_gui.py start_seq line: 152 -> INFO HELLO there
+2023-08-15 13:51:45,820 __main__[26104] pre_gui.py start_seq line: 151 -> ERROR HELLO
+2023-08-15 13:51:45,824 __main__[26104] pre_gui.py start_seq line: 152 -> INFO HELLO there
+2023-08-15 13:51:47,019 __main__[26104] pre_gui.py start_seq line: 151 -> ERROR HELLO
+2023-08-15 13:51:47,022 __main__[26104] pre_gui.py start_seq line: 152 -> INFO HELLO there
+2023-08-15 13:51:47,932 __main__[26104] pre_gui.py start_seq line: 151 -> ERROR HELLO
+2023-08-15 13:51:47,935 __main__[26104] pre_gui.py start_seq line: 152 -> INFO HELLO there
+2023-08-15 13:51:49,054 __main__[26104] pre_gui.py start_seq line: 151 -> ERROR HELLO
+2023-08-15 13:51:49,056 __main__[26104] pre_gui.py start_seq line: 152 -> INFO HELLO there
+2023-08-15 13:51:49,489 __main__[26104] pre_gui.py start_seq line: 151 -> ERROR HELLO
+2023-08-15 13:51:49,492 __main__[26104] pre_gui.py start_seq line: 152 -> INFO HELLO there
+2023-08-15 13:51:50,205 __main__[26104] pre_gui.py start_seq line: 151 -> ERROR HELLO
+2023-08-15 13:51:50,208 __main__[26104] pre_gui.py start_seq line: 152 -> INFO HELLO there
+2023-08-15 13:51:50,582 __main__[26104] pre_gui.py start_seq line: 151 -> ERROR HELLO
+2023-08-15 13:51:50,585 __main__[26104] pre_gui.py start_seq line: 152 -> INFO HELLO there
+2023-08-15 13:51:51,238 __main__[26104] pre_gui.py start_seq line: 151 -> ERROR HELLO
+2023-08-15 13:51:51,241 __main__[26104] pre_gui.py start_seq line: 152 -> INFO HELLO there
+2023-08-15 13:51:52,886 __main__[26104] pre_gui.py start_seq line: 151 -> ERROR HELLO
+2023-08-15 13:51:52,888 __main__[26104] pre_gui.py start_seq line: 152 -> INFO HELLO there
+2023-08-15 13:51:53,821 __main__[26104] pre_gui.py start_seq line: 151 -> ERROR HELLO
+2023-08-15 13:51:53,823 __main__[26104] pre_gui.py start_seq line: 152 -> INFO HELLO there
+2023-08-15 13:51:54,888 __main__[26104] pre_gui.py start_seq line: 151 -> ERROR HELLO
+2023-08-15 13:51:54,893 __main__[26104] pre_gui.py start_seq line: 152 -> INFO HELLO there
+2023-08-15 13:51:55,790 __main__[26104] pre_gui.py start_seq line: 151 -> ERROR HELLO
+2023-08-15 13:51:55,793 __main__[26104] pre_gui.py start_seq line: 152 -> INFO HELLO there
+2023-08-15 13:51:56,508 __main__[26104] pre_gui.py start_seq line: 151 -> ERROR HELLO
+2023-08-15 13:51:56,511 __main__[26104] pre_gui.py start_seq line: 152 -> INFO HELLO there
+2023-08-15 13:51:58,359 __main__[26104] pre_gui.py start_seq line: 151 -> ERROR HELLO
+2023-08-15 13:51:58,361 __main__[26104] pre_gui.py start_seq line: 152 -> INFO HELLO there
+2023-08-15 13:51:59,792 __main__[26104] pre_gui.py start_seq line: 151 -> ERROR HELLO
+2023-08-15 13:51:59,795 __main__[26104] pre_gui.py start_seq line: 152 -> INFO HELLO there
+2023-08-15 13:52:01,616 __main__[26104] pre_gui.py start_seq line: 151 -> ERROR HELLO
+2023-08-15 13:52:01,618 __main__[26104] pre_gui.py start_seq line: 152 -> INFO HELLO there
+2023-08-15 13:52:05,072 __main__[26104] pre_gui.py start_seq line: 151 -> ERROR HELLO
+2023-08-15 13:52:05,074 __main__[26104] pre_gui.py start_seq line: 152 -> INFO HELLO there
+2023-08-15 13:52:06,504 __main__[26104] pre_gui.py start_seq line: 151 -> ERROR HELLO
+2023-08-15 13:52:06,506 __main__[26104] pre_gui.py start_seq line: 152 -> INFO HELLO there
+2023-08-15 13:52:07,916 __main__[26104] pre_gui.py start_seq line: 151 -> ERROR HELLO
+2023-08-15 13:52:07,918 __main__[26104] pre_gui.py start_seq line: 152 -> INFO HELLO there
+2023-08-15 13:52:09,363 __main__[26104] pre_gui.py start_seq line: 151 -> ERROR HELLO
+2023-08-15 13:52:09,367 __main__[26104] pre_gui.py start_seq line: 152 -> INFO HELLO there
+2023-08-15 13:52:10,765 __main__[26104] pre_gui.py start_seq line: 151 -> ERROR HELLO
+2023-08-15 13:52:10,768 __main__[26104] pre_gui.py start_seq line: 152 -> INFO HELLO there
+2023-08-15 13:52:11,967 __main__[26104] pre_gui.py start_seq line: 151 -> ERROR HELLO
+2023-08-15 13:52:11,969 __main__[26104] pre_gui.py start_seq line: 152 -> INFO HELLO there
+2023-08-15 13:52:13,394 __main__[26104] pre_gui.py start_seq line: 151 -> ERROR HELLO
+2023-08-15 13:52:13,397 __main__[26104] pre_gui.py start_seq line: 152 -> INFO HELLO there
+2023-08-16 08:43:29,085 __main__[20924] pre_gui.py start_seq line: 151 -> ERROR HELLO
+2023-08-16 08:43:29,092 __main__[20924] pre_gui.py start_seq line: 152 -> INFO HELLO there
+2023-08-16 08:44:44,776 __main__[12656] pre_gui.py start_seq line: 151 -> ERROR HELLO
+2023-08-16 08:44:44,780 __main__[12656] pre_gui.py start_seq line: 152 -> INFO HELLO there
+2023-08-16 09:13:33,272 __main__[23520] pre_gui.py start_seq line: 151 -> ERROR HELLO
+2023-08-16 09:13:33,283 __main__[23520] pre_gui.py start_seq line: 152 -> INFO HELLO there
+2023-08-16 09:54:22,870 __main__[3996] pre_gui.py start_seq line: 151 -> ERROR HELLO
+2023-08-16 09:54:22,878 __main__[3996] pre_gui.py start_seq line: 152 -> INFO HELLO there

@@ -1,0 +1,43 @@
+---
+config:
+  opm:
+    model: K-N7744C-00162
+    version:
+    protocol: Telnet
+    connection: 192.168.0.2
+
+  wm:
+    model:
+    version:
+    protocol: Telnet
+    connection: 192.168.0.11
+
+  netB:
+    CUS-3409-001:
+      model:
+      version:
+      protocol: Telnet
+      connection: 192.168.0.5
+    CUS-3409-002:
+      model:
+      version:
+      protocol: Telnet
+      connection: 192.168.0.4
+
+  SW:
+    model:
+    version:
+    protocol: VISA
+    connection: inst
+
+  LS:
+    model:
+    version:
+    protocol: com
+    connection: com 3
+
+
+
+
+
+

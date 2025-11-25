@@ -1,0 +1,14 @@
+{% extends "task/layout.html" %}
+{% block body %}
+<h1>
+    What the hell is this?
+</h1>
+    <ul>
+        {% for task in tasks %} 
+    <li> {{task}}</li>
+    {% empty %}
+    <li>No task.</li>
+    {% endfor %}
+    </ul>
+    <a href="{% url 'task:add' %}">add new task</a>
+{% endblock %}

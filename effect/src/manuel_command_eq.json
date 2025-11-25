@@ -1,0 +1,34 @@
+{
+  "scpi": {
+    "version": "*IDN?",
+    "operation_complete": "*OPC?",
+    "clears_all_status": "*CLS",
+    "standard_event_status": "*ESE?",
+    "standard_event_status_register": "*ESR?",
+    "enables_the_operation_complete_bit": "*OPC",
+    "resets": "*RST",
+    "recalls_settings_from_memory(1-9)": "*RCL n",
+    "saves_current_settings_to_memory(1-9)": "*SAV n",
+    "wait_until_all_previous_commands_and_queries_are_complete": "*WAI"
+  },
+  "bristol": {
+    "version": "*IDN?",
+    "operation_complete": "*OPC?",
+    "power_unit": ":UNIT:POW?",
+    "power_measure_scalar": ":READ:SCA:POW?",
+    "temp_measure_scalar": ":READ:SCA:ENV?",
+    "freq_measure_scalar": ":READ:SCA:FREQ?",
+    "wavelength_measure_scalar": ":READ:SCA:WAV?",
+    "input_laser_num_measure_scalar": ":READ:SCA:WNUM?"
+  },
+  "34405A": {
+    "version": "*IDN?",
+    "current_measure_ac": "MEASure:CURRent:AC?",
+    "temperature_unit": "UNIT:ENV?"
+  },
+  "JGR Optics": {
+    "check_route_close_on_ln": "ROUTE:CLOSE {};CLOSE?",
+    "check_state_op_enable_on_ln": "STAT:OPER:ENAB {};ENAB?"
+
+  }
+}

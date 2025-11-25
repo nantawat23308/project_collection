@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE log4j:configuration SYSTEM "log4j.dtd" >
+<log4j:configuration>
+
+	<appender name="rollFileAppend" class="org.apache.log4j.RollingFileAppender">
+		<param name="File" value="${logFileLocation}/cckTrace.log" />
+		<param name="Append" value="true" />
+		<param name="MaxFileSize" value="1MB" />
+		<param name="MaxBackupIndex" value="10" />
+		<layout class="org.apache.log4j.PatternLayout">
+			<param name="ConversionPattern" value="%d{yyyy-MM-dd hh:mm:ss} %-5p [%t] -  %m%n" />
+		</layout>
+	</appender>
+
+<!-- 	<appender name="consoleAppender" class="org.apache.log4j.ConsoleAppender">
+		<layout class="org.apache.log4j.PatternLayout">
+			<param name="ConversionPattern" value="%d{yyyy-MM-dd hh:mm:ss} %-5p [%t] -  %m%n" />
+		</layout>
+
+		<filter class="org.apache.log4j.varia.LevelRangeFilter">
+			<param name="LevelMin" value="INFO" />
+			<param name="LevelMax" value="INFO" />
+		</filter>
+	</appender>  -->
+
+	<appender name="rollFileAppendQuartz" class="org.apache.log4j.RollingFileAppender">
+		<param name="File" value="${logFileLocation}/QuartzTrace.log" />
+		<param name="Append" value="true" />
+		<param name="MaxFileSize" value="1MB" />
+		<param name="MaxBackupIndex" value="10" />
+
+		<layout class="org.apache.log4j.PatternLayout">
+			<param name="ConversionPattern"
+				value="%d{yyyy-MM-dd hh:mm:ss} %-5p [%t] - %C{1}.%M -> %m%n" />
+		</layout>
+	</appender>
+
+
+	<!-- send all error logs to an email address -->
+
+	<appender name="nsrisuwo@cisco.com" class="org.apache.log4j.net.SMTPAppender">
+		<param name="SMTPHost" value="smtp.cisco.com" />
+		<param name="SMTPUsername" value="user@cisco.com" />
+		<param name="SMTPPassword" value="password" />
+		<param name="From" value="info@cisco.com" />
+		<param name="To" value="user@cisco.com" />
+		<param name="Cc" value="user@cisco.com" />
+		<param name="Subject" value="[QUARTZ ERROR LOG]" />
+		<param name="BufferSize" value="50" />
+		<param name="threshold" value="error" />
+
+		<layout class="org.apache.log4j.PatternLayout">
+			<param name="ConversionPattern" value="%d{ABSOLUTE} %5p %c{1}:%L - %m%n" />
+		</layout>
+
+	</appender>
+
+	<logger name="org.quartz">
+		<level value="ALL" />
+		<appender-ref ref="rollFileAppendQuartz" />
+	</logger>
+
+	<logger name="mailLogger" additivity="false">
+		<level value="ERROR" />
+		<appender-ref ref="mailAppender" />
+	</logger>
+
+	<logger name="fileLogger" additivity="false">
+		<level value="ALL" />
+		<appender-ref ref="rollFileAppend" />
+	</logger>
+
+	<!--  <logger name="consoleLogger" additivity="false">
+		<level value="INFO" />
+		<appender-ref ref="consoleAppender" />
+	</logger>  -->
+
+	<!--LogLevel: OFF, FATAL, ERROR, WARN, INFO, DEBUG, ALL -->
+
+	<root>
+		<level value="DEBUG" />
+		<appender-ref ref="rollFileAppend" />
+		<appender-ref ref="rollFileAppendQuartz" />
+	</root>
+</log4j:configuration>

@@ -1,0 +1,33 @@
+{% extends "master.html" %}
+
+{% block title %}
+Main Query TOSA
+
+{% endblock %}
+
+{% block content %}
+        <h1>TOSA Data Query</h1>
+        <div>
+            <table>
+                <tr>
+                  <th>Serial</th>
+                  <th>Part Number</th>
+                  <th>Start Date</th>
+                  <th>Last Operation</th>
+                  <th>Status Last Operation</th>
+                </tr>
+                {% for i in srdata %}
+                <tr>
+                    <td><a href="details/{{ i.id }}">{{ i.serial }}</a></td>
+                    <td>{{ i.part_number }}</td>
+                    <td>{{ i.start_date }}</td>
+                    <td>{{ i.last_operation }}</td>
+                    <td>{{ i.status_last }}</td>
+                </tr>
+                
+                {% endfor %}
+            </table>
+            <hr>
+        </div>
+        <p><a href="/">Home</a></p>
+{% endblock %}

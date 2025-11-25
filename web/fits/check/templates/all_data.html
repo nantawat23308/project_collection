@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- <link rel="stylesheet" href="styles.css"> -->
+</head>
+<body>
+    <h1>TOSA query</h1>
+    <div>
+        <table>
+            <tr>
+              <th>Serial</th>
+              <th>Part Number</th>
+              <th>Start Date</th>
+            </tr>
+            {% for i in srdata %}
+            <tr>
+                <td><a href="details/{{ i.id }}">{{ i.serial }}</a></td>
+                <td>{{ i.part_number }}</td>
+                <td>{{ i.start_date }}</td>
+            </tr>
+            {% endfor %}
+        </table>
+    </div>
+    <!-- <ul>
+        {% for i in srdata %}
+        <li>{{ i.serial }} {{ i.part_number }} {{ i.start_date }}</li>
+        {% endfor %}
+    </ul> -->
+</body>
+</html>

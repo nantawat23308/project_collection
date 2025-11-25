@@ -1,0 +1,11 @@
+{% extends "master.html" %}
+{% block title %}
+Details TOSA
+{% endblock %}
+{% block content %}
+    <h1>{{ srdata.serial }}</h1>
+    <p>Serial: {{ srdata.serial }}</p>
+    <p>Part Number: {{ srdata.part_number }}</p>
+    <p>Start Test: {{ srdata.start_date }}</p>
+    <p>Back to <a href="/tosa">Check</a></p>
+{% endblock %}

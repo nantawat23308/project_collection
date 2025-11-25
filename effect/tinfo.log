@@ -1,0 +1,14 @@
+2023-08-09 14:04:01,573 __main__[6764] __init__.py <module> line: 42 -> INFO Test INFO
+2023-08-09 14:04:01,575 __main__[6764] __init__.py <module> line: 44 -> ERROR Test ERROR
+2023-08-09 14:04:01,577 __main__[6764] __init__.py <module> line: 45 -> WARNING Test warning
+2023-08-09 14:04:01,578 __main__[6764] __init__.py <module> line: 46 -> CRITICAL Test Critical
+2023-08-16 09:19:05,525 src.pre_gui[9072] pre_gui.py start_seq line: 151 -> ERROR HELLO
+2023-08-16 09:19:05,530 src.pre_gui[9072] pre_gui.py start_seq line: 152 -> INFO HELLO there
+2023-08-16 09:19:12,413 src.pre_gui[13508] pre_gui.py start_seq line: 151 -> ERROR HELLO
+2023-08-16 09:19:12,422 src.pre_gui[13508] pre_gui.py start_seq line: 152 -> INFO HELLO there
+2023-08-16 09:19:27,055 src.pre_gui[18212] pre_gui.py start_seq line: 151 -> ERROR HELLO
+2023-08-16 09:19:27,059 src.pre_gui[18212] pre_gui.py start_seq line: 152 -> INFO HELLO there
+2023-08-16 09:19:37,138 src.pre_gui[19228] pre_gui.py start_seq line: 151 -> ERROR HELLO
+2023-08-16 09:19:37,144 src.pre_gui[19228] pre_gui.py start_seq line: 152 -> INFO HELLO there
+2023-08-16 09:22:00,140 src.pre_gui[12572] pre_gui.py start_seq line: 151 -> ERROR HELLO
+2023-08-16 09:22:00,143 src.pre_gui[12572] pre_gui.py start_seq line: 152 -> INFO HELLO there

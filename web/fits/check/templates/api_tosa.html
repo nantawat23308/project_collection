@@ -1,0 +1,20 @@
+{% extends "master.html" %}
+
+{% block title %}
+Main Query TOSA
+
+{% endblock %}
+
+{% block content %}
+        <h1>TOSA Data Query</h1>
+        <div>
+            <input type="text" name="ip" id="pi" required placeholder="IP Raspbery Pi"/>
+            <button type="button">Link</button>
+            <input type="text" name="ip" id="pi" required placeholder="Commnad Send str"/>
+            <button type="button">Click</button>
+        </div>
+        <div>
+            <br>
+        <p id="container"></p>
+        <button id="home"><a href="/">Home</a></button>
+{% endblock %}

@@ -1,0 +1,22 @@
+total 90
+drwxr-xr-x 1 nantawats 1049089     0 Sep 26 11:03 ./
+drwxr-xr-x 1 nantawats 1049089     0 Sep 26 10:24 ../
+-rw-r--r-- 1 nantawats 1049089     0 Sep 26 10:48 10-seo-2022.py
+-rw-r--r-- 1 nantawats 1049089   310 Sep 19 11:08 17-sep-2022.py
+-rw-r--r-- 1 nantawats 1049089   182 Sep 19 19:06 17-sep-2022_2.py
+-rw-r--r-- 1 nantawats 1049089   395 Sep 26 10:50 19-sep-2022.py
+-rw-r--r-- 1 nantawats 1049089   219 Sep 21 18:45 19-sep-2022_2.py
+-rw-r--r-- 1 nantawats 1049089  1543 Sep 21 18:36 21-sep-2022.py
+-rw-r--r-- 1 nantawats 1049089  1738 Sep 21 18:44 21-sep-2022_2.py
+-rw-r--r-- 1 nantawats 1049089    97 Sep 26 09:49 24-sep-2022.py
+-rw-r--r-- 1 nantawats 1049089   440 Sep 14 20:00 9-sep-2022.py
+-rw-r--r-- 1 nantawats 1049089   382 Sep 24 08:09 9-sep-2022_2.py
+-rw-r--r-- 1 nantawats 1049089  2140 Sep 20 14:39 Untitled-1.ipynb
+-rw-r--r-- 1 nantawats 1049089   366 Sep 21 18:45 client_secret_665877861250-i6madn6v27tbbgneb13tmjujg5310fvl.apps.googleusercontent.com.json
+-rw-r--r-- 1 nantawats 1049089   366 Sep 21 16:47 credentials.json.json
+-rw-r--r-- 1 nantawats 1049089 32693 Sep 15 16:57 data_visualization.jpg
+-rw-r--r-- 1 nantawats 1049089  1459 Sep 14 19:42 gen_account_credential_failover.py
+-rw-r--r-- 1 nantawats 1049089     0 Sep 26 10:39 newfie_fortest
+drwxr-xr-x 1 nantawats 1049089     0 Sep 26 10:00 newfile_fortest/
+-rw-r--r-- 1 nantawats 1049089     0 Sep 26 11:05 test.txt
+-rw-r--r-- 1 nantawats 1049089     0 Sep 21 18:56 test_bellabrix.py

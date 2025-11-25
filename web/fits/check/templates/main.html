@@ -1,0 +1,14 @@
+{% extends "master.html" %}
+
+{% block title %}
+TOSA
+{% endblock %}
+
+{% block content%}
+<h1>TOSA status</h1>
+<p><a href="check/">Check in</a></p>
+<p><a href="tosa/">Query</a></p>
+<p><a href="tosa/api/">TOSA API</a></p>
+<hr>
+<h2>{% now "Y-m-d G:i" %}</h2>
+{% endblock %}
